@@ -2,7 +2,7 @@
 *   family name
 *   order
 *   phylum
-*   which files to download (.fna .faa etc.)
+*   which files to download (.fna, .faa, all etc.)
 *   whether to look in DRAFTs or not
 *   output dir
 
