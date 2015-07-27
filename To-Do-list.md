@@ -12,4 +12,4 @@
 *   create folders
 *   download
 
-### fetch list from ncbi taxonomy (low prio, can be made manually relatively easily)
+### auto-fetch list from ncbi taxonomy (low prio, can be made manually relatively easily)
