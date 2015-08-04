@@ -13,3 +13,7 @@
 *   download
 
 ### auto-fetch list from ncbi taxonomy (low prio, can be made manually relatively easily)
+
+
+Notes:
+* I could have it so that searching bacteria or bacteria_DRAFT is a flag.
