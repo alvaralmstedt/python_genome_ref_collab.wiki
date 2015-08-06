@@ -17,3 +17,4 @@
 
 Notes:
 * I could have it so that searching bacteria or bacteria_DRAFT is a flag.
+* A a script that downloads all the bacterial .gbk files from the ftp: http://www2.warwick.ac.uk/fac/sci/moac/people/students/peter_cock/python/ftp/
